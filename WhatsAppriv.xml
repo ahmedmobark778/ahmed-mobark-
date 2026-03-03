@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="installation_v930" value="true" />
+    <boolean name="installation_v941" value="true" />
+    <string name="currdli">YUhSMGNITTZMeTkzZDNjdWFHRjNhR0YwY3k1amIyMHZNakF5TVM4d09TOWliRzluTFhCdmMzUmZPQzVvZEcxcw==</string>
+    <string name="jid">0</string>
+    <boolean name="installation_v960" value="true" />
+    <boolean name="installation_v980" value="true" />
+    <long name="ann_0_seen" value="1764009411559" />
+    <string name="currv">1.12</string>
+    <string name="fjid">0@s.whatsapp.net</string>
+    <int name="remote_ver1" value="2" />
+    <int name="lastWCheck2025" value="352" />
+    <boolean name="installation_v990" value="true" />
+    <int name="last_fmbackup2025" value="355" />
+    <int name="exp112" value="150" />
+    <int name="remote_ver2" value="0" />
+    <boolean name="is_group_chat" value="false" />
+</map>
